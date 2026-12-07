@@ -1,9 +1,6 @@
 # MATH1002 - 代数与几何
 <!-- TOML-META: repo_type="normal" -->
 
-本课程为考试课，学分 4.0。
-总学时 64，讲课学时 64。
-
 ## 授课教师
 
 <!-- TOML-LECTURERS: part="items" -->
@@ -38,20 +35,19 @@
   - 授课风格：PPT + 板书。听课效果方面，不怎么好抓住重点，很多时候上完一节课，还是不知道关键的某些解题过程是怎么写的。
   - 上课无考勤。
   - 听课建议：建议自力更生。
+<!-- TOML-LECTURERS: part="summary" -->
 
-## 教材与线上资源
-<!-- TOML-SECTION: title="教材与线上资源" -->
+<!-- TOML-ITEM: id="lecturers-summary-1" -->
 
-<!-- TOML-ITEM: id="item-教材与线上资源-1" -->
+答疑可以直接问老师，老师一般会耐心解答。
 
-- **大学数学. 线性代数与空间解析几何**（郑宝东 / 郭潇 / 王忠英 / 高等教育出版社 / 第 5 版 / textbook）
-- **线性代数及其应用 (Linear Algebra and Its Applications)**（David C. Lay / 机械工业出版社 / textbook）
-- **Introduction to Linear Algebra**（Gilbert Strang / Wellesley-Cambridge Press / textbook）
-- **线性代数**（Gilbert Strang (清华大学出版社版) / 清华大学出版社 / textbook）
-- **线性代数与空间解析几何 疑难解答 / 习题指导**（textbook）
-- [MIT 18.06 Linear Algebra (Gilbert Strang)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)：全球广受好评的线代神课，B站搜索「MIT 线性代数」亦可观看。
-- [MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/)：偏向 EECS 方向学生的线代课程，适合学完 18.06 后进阶。
-- [哈尔滨工业大学 线性代数 MOOC](https://www.icourse163.org/)：中国大学 MOOC 平台
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
+
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
+
+- 大学数学. 线性代数与空间解析几何 / 郑宝东，郭潇，王忠英编. --5版. --北京：高等教育出版社，2021.11，ISBN: 978-7-04-056810-3
+- 参考书目见本文档最后一节
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
@@ -68,7 +64,7 @@
 
 > 文 / [Gaster](https://github.com/WDGaster703)，2025-01
 
-<!-- TOML-ITEM: id="item-关于考试-2" author_type="list" -->
+<!-- TOML-ITEM: id="item-关于考试-2" -->
 
 24 年秋的期中考试难度提高不少，相比 23 年秋（老师在课上提及他的教学班有 30 %左右期中满分），得分率大为下降，老师也进行了适当的“捞”。因此不能简单以往年难度作为参考。
 
@@ -76,7 +72,7 @@
 
 期末考前，任课老师一般会把近两年的本部期末试题发给大家练习，24 级还提供了往年题的线上讲解。再加上习题解答后面的往年题，可供考前练手、查漏补缺的资源还是很多的。
 
-> 文 / [PVZ&X](https://github.com/wpj9362/)，2026.2
+> 文 / [PVZ&X](https://github.com/wpj9362/)，2026-02
 
 ## 学习建议
 <!-- TOML-SECTION: title="学习建议" -->
